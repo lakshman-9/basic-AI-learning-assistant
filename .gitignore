@@ -1,0 +1,10 @@
+#Virtual Environment Folder
+w_flowenv
+
+#Environment variables/ API Keys
+.env
+
+#python caching files
+__pychace__/
+*.pyc
+
